@@ -1,4 +1,4 @@
-## Note
+## Useful links
 
 - alternative parser http://fnl.es/medline-kung-fu.html
 - the medline xml are available here ftp://ftp.nlm.nih.gov/nlmdata/.medleasebaseline/gz/
