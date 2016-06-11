@@ -4,8 +4,7 @@
 - Pubmed Open-Access (OA) dataset is available at http://www.ncbi.nlm.nih.gov/pmc/tools/ftp/
 - the MEDLINE xmls are available here ftp://ftp.nlm.nih.gov/nlmdata/.medleasebaseline/gz/
 - the MEDLINE xmls weekly updates are available here ftp://ftp.nlm.nih.gov/nlmdata/.medlease/gz/
-
-## MEDLINE DTD
+- transform MEDLINE XML to json using node, https://github.com/ldbib/MEDLINEXMLToJSON
 
 Here is a snippet from MEDLINE DTD. We can use it to see available tag from MEDLINE xml.
 
