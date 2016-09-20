@@ -13,18 +13,18 @@ wget ftp://ftp.nlm.nih.gov/nlmdata/.medlease/gz/*.gz
 Assuming that `pubmed_parser` is in the path, then, run the following to preprocessing all files:
 
 ```python
+import os
+from glob import glob
+import pubmed_parser as pp
 from pyspark.sql import SparkSession
 from pyspark.sql import Row
-from glob import glob
-from os import path
-import pubmed_parser as pp
 
 ss = SparkSession(sc)
 
 medline_files_rdd = sc.parallelize(glob('data/*.gz'), numSlices=1000)
 
 parse_results_rdd = medline_files_rdd.\
-    flatMap(lambda x: [Row(file_name=path.basename(x), **publication_dict) 
+    flatMap(lambda x: [Row(file_name=os.path.basename(x), **publication_dict) 
                        for publication_dict in pp.parse_medline_xml(x)])
 
 medline_df = parse_results_rdd.toDF()
