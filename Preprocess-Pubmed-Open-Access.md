@@ -22,5 +22,28 @@ parse_results_rdd = pubmed_oa_rdd.map(lambda x: Row(file_name=os.path.basename(x
 pubmed_oa_df_sel = pubmed_oa_df[['full_title', 'abstract', 'doi', 
                                  'file_name', 'pmc', 'pmid', 
                                  'publication_year', 'publisher_id', 'journal', 'subjects']]
-pubmed_oa_df_sel.write.parquet('pubmed_oa_sample.parquet')
+pubmed_oa_df_sel.write.parquet('pubmed_oa.parquet')
+```
+
+Here is to parse only author to separate table
+
+```python
+def parse_name(p):
+    author_list = p.author_list
+    author_table = list()
+    if len(author_list) >= 1:
+        for author in author_list:
+            r = Row(pmc=p.pmc, pmid=p.pmid, last_name=author[0], 
+                    first_name=author[1], author_id=author[2])
+            author_table.append(r)
+        return author_table
+    else:
+        return None
+
+parse_name_rdd = parse_results_rdd.map(lambda x: parse_name(x)).\
+    filter(lambda x: x is not None).\
+    flatMap(lambda xs: [x for x in xs])
+
+parse_name_df = parse_name_rdd.toDF()
+parse_name_df.write.parquet('pubmed_oa_author.parquet')
 ```
