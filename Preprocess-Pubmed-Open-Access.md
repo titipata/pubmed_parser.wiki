@@ -25,7 +25,7 @@ pubmed_oa_df_sel = pubmed_oa_df[['full_title', 'abstract', 'doi',
 pubmed_oa_df_sel.write.parquet('pubmed_oa.parquet')
 ```
 
-Here is to parse only author to separate table
+Here is the script to parse only author to separate dataframe
 
 ```python
 def parse_name(p):
@@ -34,7 +34,7 @@ def parse_name(p):
     if len(author_list) >= 1:
         for author in author_list:
             r = Row(pmc=p.pmc, pmid=p.pmid, last_name=author[0], 
-                    first_name=author[1], author_id=author[2])
+                    first_name=author[1], affiliation_id=author[2])
             author_table.append(r)
         return author_table
     else:
@@ -46,4 +46,27 @@ parse_name_rdd = parse_results_rdd.map(lambda x: parse_name(x)).\
 
 parse_name_df = parse_name_rdd.toDF()
 parse_name_df.write.parquet('pubmed_oa_author.parquet')
+```
+
+And here is the script to parse affiliation to dataframe
+
+```python
+def parse_affiliation(p):
+    affiliation_list = p.affiliation_list
+    affiliation_table = list()
+    if len(affiliation_list) >= 1:
+        for affil in affiliation_table:
+            r = Row(pmc=p.pmc, pmid=p.pmid, 
+                    affiliation_id=affil[0], affiliation=affil[1])
+            affiliation_table.append(r)
+        return affiliation_table
+    else:
+        return None
+
+parse_affil_rdd = parse_results_rdd.map(lambda x: parse_affiliation(x)).\
+    filter(lambda x: x is not None).\
+    flatMap(lambda xs: [x for x in xs])
+
+parse_affil_df = parse_affil_rdd.toDF()
+parse_name_df.write.parquet('pubmed_oa_affiliation.parquet')
 ```
