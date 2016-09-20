@@ -55,7 +55,7 @@ def parse_affiliation(p):
     affiliation_list = p.affiliation_list
     affiliation_table = list()
     if len(affiliation_list) >= 1:
-        for affil in affiliation_table:
+        for affil in affiliation_list:
             r = Row(pmc=p.pmc, pmid=p.pmid, 
                     affiliation_id=affil[0], affiliation=affil[1])
             affiliation_table.append(r)
