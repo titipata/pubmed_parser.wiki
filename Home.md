@@ -1,3 +1,10 @@
+## Workflow of Pubmed Parser with PySpark
+
+we includes snippets on how to parse whole dataset on wiki page including
+
+- [MEDLINE](https://github.com/titipata/pubmed_parser/wiki/Preprocess-MEDLINE-Baseline-and-updates)
+- [Pubmed Open-Access Subset](https://github.com/titipata/pubmed_parser/wiki/Preprocess-Pubmed-OA)
+
 ## Useful links
 
 - alternative parser http://fnl.es/medline-kung-fu.html
