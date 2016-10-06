@@ -10,7 +10,7 @@ Untar file to `data` folder
 tar -xzf comm_use.A-B.xml.tar.gz --directory data/
 ```
 
-Running parser in PySpark as follows
+Running parser in PySpark as follows (see full script [WIP] [here](https://github.com/titipata/pubmed_parser/blob/master/scripts/pubmed_oa_spark.py#L88-L111))
 
 ```python
 import os
