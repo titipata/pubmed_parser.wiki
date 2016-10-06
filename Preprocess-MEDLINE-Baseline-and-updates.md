@@ -1,11 +1,11 @@
-In a `data` folder:
+Create a `data` folder and download baseline
 
-Download baseline
 ```bash
 wget ftp://ftp.nlm.nih.gov/nlmdata/.medleasebaseline/gz/*.gz
 ```
 
 Download updates
+
 ```bash
 wget ftp://ftp.nlm.nih.gov/nlmdata/.medlease/gz/*.gz
 ```
@@ -54,6 +54,7 @@ windowed_df.where('is_deleted = False and pos = 1').\
 
 
 To compute tfidf using pyspark
+
 ```python
 from pyspark.sql import functions
 
