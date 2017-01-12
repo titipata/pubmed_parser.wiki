@@ -10,7 +10,14 @@ Download updates
 wget ftp://ftp.nlm.nih.gov/nlmdata/.medlease/gz/*.gz
 ```
 
-Assuming that `pubmed_parser` is in the path, then, run the following to preprocessing all files:
+Assuming that `pubmed_parser` is in the path. If `pubmed_parser` is not in the path, we can produce `egg` file 
+`python setup.py bdist_egg` from repository and add it manually.
+
+```bash
+sc.addPyFile('pubmed_parser/dist/pubmed_parser-0.1.dev0-py2.7.egg')
+```
+
+Then, run the following to preprocessing all files:
 
 ```python
 import os
