@@ -61,9 +61,7 @@ windowed_df.where('is_deleted = False and pos = 1').\
 
 To parse Grant ID table, do the following
 
-```
-# parse grant from medline
-
+```python
 grant_df = medline_files_rdd.\
     flatMap(lambda x: [Row(file_name=os.path.basename(x), **grant_dict) 
                        for grant_dict in pp.parse_medline_grant_id(x)]).\
