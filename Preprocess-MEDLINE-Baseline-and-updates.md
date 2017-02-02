@@ -26,7 +26,7 @@ import pubmed_parser as pp
 from pyspark.sql import SparkSession
 from pyspark.sql import Row
 
-medline_files_rdd = spark.parallelize(glob('data/*.gz'), numSlices=1000)
+medline_files_rdd = spark.sparkContext.parallelize(glob('data/*.gz'), numSlices=1000)
 
 parse_results_rdd = medline_files_rdd.\
     flatMap(lambda x: [Row(file_name=os.path.basename(x), **publication_dict) 
