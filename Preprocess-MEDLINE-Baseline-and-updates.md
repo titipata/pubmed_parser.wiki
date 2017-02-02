@@ -14,7 +14,7 @@ Assuming that `pubmed_parser` is in the path. If `pubmed_parser` is not in the p
 by running `python setup.py bdist_egg` in repository and add it manually by running the following:
 
 ```bash
-sc.addPyFile('pubmed_parser/dist/pubmed_parser-0.1.dev0-py2.7.egg')
+spark.sparkContext.addPyFile('pubmed_parser/dist/pubmed_parser-0.1.dev0-py2.7.egg')
 ```
 
 Then, run the following to preprocessing all files:
@@ -26,9 +26,7 @@ import pubmed_parser as pp
 from pyspark.sql import SparkSession
 from pyspark.sql import Row
 
-ss = SparkSession(sc)
-
-medline_files_rdd = sc.parallelize(glob('data/*.gz'), numSlices=1000)
+medline_files_rdd = spark.parallelize(glob('data/*.gz'), numSlices=1000)
 
 parse_results_rdd = medline_files_rdd.\
     flatMap(lambda x: [Row(file_name=os.path.basename(x), **publication_dict) 
@@ -42,7 +40,7 @@ medline_df.write.parquet('raw_medline.parquet', compression='gzip')
 Now, we will process the updates and deletes.
 
 ```python
-medline_df = ss.read.parquet('raw_medline.parquet')
+medline_df = spark.read.parquet('raw_medline.parquet')
 
 from pyspark.sql import Window
 from pyspark.sql.functions import rank, max, sum, desc
