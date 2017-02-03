@@ -2,6 +2,7 @@
 
 We includes PySpark snippets on how to parse Pubmed Open-Access and MEDLINE dataset on wiki page here
 
+- [Setup Spark 2.1](https://github.com/titipata/pubmed_parser/wiki/Setup-Spark-2.1)
 - [MEDLINE](https://github.com/titipata/pubmed_parser/wiki/Preprocess-MEDLINE-Baseline-and-updates)
 - [Pubmed Open-Access Subset](https://github.com/titipata/pubmed_parser/wiki/Preprocess-Pubmed-Open-Access)
 
