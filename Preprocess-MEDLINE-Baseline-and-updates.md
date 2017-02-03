@@ -73,7 +73,7 @@ To compute tfidf using pyspark
 ```python
 from pyspark.sql import functions
 
-final_results_df = ss.read.parquet('medline_lastview.parquet')
+final_results_df = spark.read.parquet('medline_lastview.parquet')
 # we will create a column content that concatenas author, affiliation, title, and abstract
 content_df = final_results_df.select(final_results_df.pmid, 
                         functions.trim(functions.concat_ws(' ', 
@@ -98,5 +98,5 @@ tdidf_df = tfidf_model.transform(content_df).select('pmid', 'tfidf')
 
 tfidf_model.save('tfidf.model')
 
-tdidf_df.write.parquet('tfidf.parquet', compression='gzip')
+tdidf_df.write.parquet('tfidf.parquet')
 ```
