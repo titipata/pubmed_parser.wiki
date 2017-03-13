@@ -14,7 +14,7 @@ Assuming that `pubmed_parser` is in the path. If `pubmed_parser` is not in the p
 by running `python setup.py bdist_egg` in repository and add it manually by running the following:
 
 ```bash
-spark.sparkContext.addPyFile('pubmed_parser/dist/pubmed_parser-0.1.dev0-py2.7.egg')
+spark.sparkContext.addPyFile('pubmed_parser/dist/pubmed_parser-0.1-py3.5.egg') # building with Python 3.5
 ```
 
 Then, run the following to preprocessing all files:
