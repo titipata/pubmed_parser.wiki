@@ -34,7 +34,7 @@ parse_results_rdd = medline_files_rdd.\
 
 medline_df = parse_results_rdd.toDF()
 # save to parquet
-medline_df.write.parquet('raw_medline.parquet')
+medline_df.write.parquet('raw_medline.parquet', mode='overwrite')
 ```
 
 Now, we will process the updates and deletes.
@@ -54,7 +54,7 @@ windowed_df = medline_df.select(
 
 windowed_df.where('is_deleted = False and pos = 1').\
     write.\
-    parquet('medline_lastview.parquet')
+    parquet('medline_lastview.parquet', mode='overwrite')
 ```
 
 To parse Grant ID table, do the following
