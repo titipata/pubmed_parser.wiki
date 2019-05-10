@@ -3,7 +3,7 @@
 We include PySpark snippets on how to parse Pubmed Open-Access and MEDLINE dataset on the wiki page here
 
 - [Setup Spark 2.1](https://github.com/titipata/pubmed_parser/wiki/Setup-Spark-2.1)
-- [Download and preprocess MEDLINE dataset](https://github.com/titipata/pubmed_parser/wiki/Preprocess-MEDLINE-Baseline-and-updates)
+- [Download and preprocess MEDLINE dataset](https://github.com/titipata/pubmed_parser/wiki/Download-and-preprocess-MEDLINE-dataset)
 - [Download and preprocess Pubmed Open-Access Subset](https://github.com/titipata/pubmed_parser/wiki/Preprocess-Pubmed-Open-Access)
 
 ## Alternative MEDLINE parsers
