@@ -1,17 +1,19 @@
 ## Workflow of Pubmed Parser with PySpark
 
-We includes PySpark snippets on how to parse Pubmed Open-Access and MEDLINE dataset on wiki page here
+We include PySpark snippets on how to parse Pubmed Open-Access and MEDLINE dataset on the wiki page here
 
 - [Setup Spark 2.1](https://github.com/titipata/pubmed_parser/wiki/Setup-Spark-2.1)
-- [MEDLINE](https://github.com/titipata/pubmed_parser/wiki/Preprocess-MEDLINE-Baseline-and-updates)
-- [Pubmed Open-Access Subset](https://github.com/titipata/pubmed_parser/wiki/Preprocess-Pubmed-Open-Access)
+- [Download and preprocess MEDLINE dataset](https://github.com/titipata/pubmed_parser/wiki/Preprocess-MEDLINE-Baseline-and-updates)
+- [Download and preprocess Pubmed Open-Access Subset](https://github.com/titipata/pubmed_parser/wiki/Preprocess-Pubmed-Open-Access)
 
-## Alternative parsers
+## Alternative MEDLINE parsers
 
 - Alternative parser http://fnl.es/medline-kung-fu.html
 - Transform MEDLINE XML to json using node, https://github.com/ldbib/MEDLINEXMLToJSON
 
-### Source links
+### Links to download Pubmed and MEDLINE dataset
+
+Here are links for downloading Pubmed OA and MEDLINE data
 
 - Pubmed Open-Access (OA) dataset is available at http://www.ncbi.nlm.nih.gov/pmc/tools/ftp/
 - the MEDLINE XMLs are available here ftp://ftp.nlm.nih.gov/nlmdata/.medleasebaseline/gz/
