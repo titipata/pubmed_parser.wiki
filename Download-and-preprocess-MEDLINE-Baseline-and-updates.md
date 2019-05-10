@@ -1,10 +1,10 @@
-Create a `data` folder and download baseline
+Create a `data` folder and download MEDLINE dataset
 
 ```bash
 wget ftp://ftp.nlm.nih.gov/nlmdata/.medleasebaseline/gz/*.gz
 ```
 
-Download updates
+And also download the updates
 
 ```bash
 wget ftp://ftp.nlm.nih.gov/nlmdata/.medlease/gz/*.gz
