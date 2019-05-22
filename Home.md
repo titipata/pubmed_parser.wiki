@@ -24,5 +24,5 @@ Here are links for downloading Pubmed OA and MEDLINE data
 
 ### Alternative implementation of MEDLINE parsers
 
-- Alternative parser http://fnl.es/medline-kung-fu.html
-- Transform MEDLINE XML to json using node, https://github.com/ldbib/MEDLINEXMLToJSON
+- [MEDLINE Kung-Fu](http://fnl.es/medline-kung-fu.html), use [medic](https://github.com/fnl/medic) to parse MEDLINE to database 
+- [MEDLINEXMLToJSON](https://github.com/ldbib/MEDLINEXMLToJSON) implemented in JavaScript
