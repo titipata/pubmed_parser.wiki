@@ -1,6 +1,6 @@
 # Snippet to setup Spark 2.1
 
-We put small snippet to setup Spark 2.1 on Jupyter Notebook here for initializing the notebook. We use Spark workflow to process MEDLINE XML data to Spark dataframe.**Note** that the path might be different.
+We put small snippet to setup Spark 2.1 on Jupyter Notebook here for initializing the notebook. We use Spark workflow to process MEDLINE XML data to Spark dataframe. **Note** that the path to downloaded Spark might be different.
 
 ```python
 import os
