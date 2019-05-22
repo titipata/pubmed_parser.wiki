@@ -6,10 +6,6 @@ We include PySpark snippets on how to parse Pubmed Open-Access and MEDLINE datas
 - [Download and preprocess MEDLINE dataset](https://github.com/titipata/pubmed_parser/wiki/Download-and-preprocess-MEDLINE-dataset)
 - [Download and preprocess Pubmed Open-Access Subset](https://github.com/titipata/pubmed_parser/wiki/Download-and-preprocess-Pubmed-Open-Access-dataset)
 
-## Alternative MEDLINE parsers
-
-- Alternative parser http://fnl.es/medline-kung-fu.html
-- Transform MEDLINE XML to json using node, https://github.com/ldbib/MEDLINEXMLToJSON
 
 ### Links to download Pubmed and MEDLINE dataset
 
@@ -20,6 +16,13 @@ Here are links for downloading Pubmed OA and MEDLINE data
 - the MEDLINE XMLs weekly updates are available here ftp://ftp.nlm.nih.gov/nlmdata/.medlease/gz/
 - MEDLINE DTD file is available at this [link](https://www.nlm.nih.gov/databases/dtd/). We can use it to see available tag from MEDLINE xml.
 
+
 ### PMC Copyright Notice
 
 - Please see copyright notice when you scrape data from website [here](https://www.ncbi.nlm.nih.gov/pmc/about/copyright/#copy-PMC)
+
+
+### Alternative implementation of MEDLINE parsers
+
+- Alternative parser http://fnl.es/medline-kung-fu.html
+- Transform MEDLINE XML to json using node, https://github.com/ldbib/MEDLINEXMLToJSON
