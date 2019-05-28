@@ -1,13 +1,14 @@
 Create a `data` folder and download MEDLINE dataset
 
 ```bash
-wget ftp://ftp.nlm.nih.gov/nlmdata/.medleasebaseline/gz/*.gz
+
+wget ftp://ftp.ncbi.nlm.nih.gov/pubmed/baseline/*.gz
 ```
 
 then, download the updates
 
 ```bash
-wget ftp://ftp.nlm.nih.gov/nlmdata/.medlease/gz/*.gz
+wget ftp://ftp.ncbi.nlm.nih.gov/pubmed/updatefiles/*.gz
 ```
 
 This should contain around 29M articles from MEDLINE after parsing.
