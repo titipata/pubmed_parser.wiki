@@ -1,7 +1,6 @@
-Create a `data` folder and download MEDLINE dataset
+Create a `data` folder and download MEDLINE dataset (URLs can be found [here](https://www.nlm.nih.gov/databases/download/pubmed_medline.html))
 
 ```bash
-
 wget ftp://ftp.ncbi.nlm.nih.gov/pubmed/baseline/*.gz
 ```
 
@@ -11,7 +10,13 @@ then, download the updates
 wget ftp://ftp.ncbi.nlm.nih.gov/pubmed/updatefiles/*.gz
 ```
 
-This should contain around 29M articles from MEDLINE after parsing.
+This should contain around 29M articles from MEDLINE after parsing. Alternatively, you can sync `ftp` files using the following commands
+
+```bash
+curlftpfs ftp://ftp.ncbi.nlm.nih.gov/pubmed/baseline/* .gz ftp_mount/
+rsync -r -t  -v --progress ftp_mount/* baseline/
+fusermount -u ftp_mount
+```
 
 Assuming that `pubmed_parser` is in the path. If `pubmed_parser` is not in the path, we can produce `egg` file 
 by running `python setup.py bdist_egg` in repository and add it manually by running the following:
