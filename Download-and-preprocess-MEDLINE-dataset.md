@@ -10,12 +10,6 @@ then, download the updates
 wget ftp://ftp.nlm.nih.gov/nlmdata/.medlease/gz/*.gz
 ```
 
-And download the recent MEDLINE files
-
-```
-wget ftp://ftp.ncbi.nlm.nih.gov/pubmed/baseline/*.gz
-```
-
 This should contain around 29M articles from MEDLINE after parsing.
 
 Assuming that `pubmed_parser` is in the path. If `pubmed_parser` is not in the path, we can produce `egg` file 
