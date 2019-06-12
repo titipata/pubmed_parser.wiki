@@ -1,4 +1,4 @@
-Create a `data` folder and download MEDLINE dataset (URLs can be found [here](https://www.nlm.nih.gov/databases/download/pubmed_medline.html))
+Create a `data` folder and download MEDLINE dataset (Bulk download URLs can be found [here](https://www.nlm.nih.gov/databases/download/pubmed_medline.html))
 
 ```bash
 wget ftp://ftp.ncbi.nlm.nih.gov/pubmed/baseline/*.gz
