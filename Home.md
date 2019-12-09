@@ -14,7 +14,7 @@ Here are links for downloading Pubmed OA and MEDLINE data
 - Pubmed Open-Access (OA) dataset is available at http://www.ncbi.nlm.nih.gov/pmc/tools/ftp/
 - the MEDLINE XMLs are available here ftp://ftp.nlm.nih.gov/nlmdata/.medleasebaseline/gz/
 - the MEDLINE XMLs weekly updates are available here ftp://ftp.nlm.nih.gov/nlmdata/.medlease/gz/
-- MEDLINE DTD file is available at this [link](https://www.nlm.nih.gov/databases/dtd/). We can use it to see available tag from MEDLINE xml.
+- MEDLINE Document Type Definitions (DTDs) file is available at this [link](https://www.nlm.nih.gov/databases/dtd/). We can use it to see available tag from MEDLINE xml.
 
 
 ### PMC Copyright Notice
