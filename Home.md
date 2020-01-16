@@ -11,7 +11,7 @@ We include PySpark snippets on how to parse Pubmed Open-Access and MEDLINE datas
 
 Here are links for downloading Pubmed OA and MEDLINE data
 
-- Pubmed Open-Access (OA) dataset is available at http://www.ncbi.nlm.nih.gov/pmc/tools/ftp/
+- Pubmed Open-Access (OA) dataset is available at http://www.ncbi.nlm.nih.gov/pmc/tools/ftp/. Here is the [FTP link](ftp://ftp.ncbi.nlm.nih.gov/pub/pmc/) for downloading the bulk of dataset.
 - the MEDLINE XMLs are available here ftp://ftp.nlm.nih.gov/nlmdata/.medleasebaseline/gz/
 - the MEDLINE XMLs weekly updates are available here ftp://ftp.nlm.nih.gov/nlmdata/.medlease/gz/
 - MEDLINE Document Type Definitions (DTDs) file is available at this [link](https://www.nlm.nih.gov/databases/dtd/). We can use it to see available tag from MEDLINE xml.
